@@ -189,4 +189,5 @@ do_deploy() {
 addtask deploy after do_install
 
 FILES:${PN} += "/boot"
+SYSROOT_DIRS:append = "/boot/atf"
 BBCLASSEXTEND = "native nativesdk"
